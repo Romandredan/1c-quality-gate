@@ -1,24 +1,24 @@
 {
   "_comment": "Закреплённая версия анализатора и контрольные суммы его бинарников. Плагин скачивает файл с релизов автора (не зеркалит) и проверяет SHA-256 до того, как запустить. Обновление версии: `node tools/runtime-bump.mjs --engine analyzer --apply`; суммы и размеры берутся из GitHub API релиза (поле digest у каждого asset).",
   "engine": "bsl-analyzer",
-  "version": "0.4.5",
+  "version": "0.4.8",
   "repo": "itrous/bsl-analyzer",
   "urlTemplate": "https://github.com/{repo}/releases/download/v{version}/{asset}",
   "targets": {
     "win32-x64": {
       "asset": "bsl-analyzer-app-windows-amd64.exe",
-      "sha256": "b5912198c277187bdd3d345ae312d6106ef1fe47cde7114f33a351b481e13f98",
-      "size": 79826432
+      "sha256": "badc82eef789c4ae9d17fcab7be685987440b2d8d37da85cfdee40a7e9d5345c",
+      "size": 86592512
     },
     "linux-x64": {
       "asset": "bsl-analyzer-app-linux-amd64",
-      "sha256": "794594022958429e8c1cf0d1926a49b2c510099b17f62282e6041d5f49939380",
-      "size": 79547376
+      "sha256": "4f63806ddc2302170eb32afbb515a7a56ab2a737bbb1fdc2abf9c5b17ede5fa4",
+      "size": 84431384
     },
     "darwin-arm64": {
       "asset": "bsl-analyzer-app-darwin-arm64",
-      "sha256": "613a96292d90bb67f26022b213dac2e277a52fdc465ce26fb7d7bc5c48ea3c57",
-      "size": 65676096
+      "sha256": "74e4498f70bd294733a71bb7a6e4fe4a4330bc5076ec99eac4147c3be3ad564a",
+      "size": 69829808
     }
   }
 }
